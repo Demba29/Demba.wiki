@@ -19,7 +19,7 @@ Ce site a été réaliser par **Demba KAMARA** et **Ismail SAADI**. Vous y retro
 
 ## Ultimate Team
 Le mode **Ultimate Team** est le plus populaire de **FC 25**. Vous pouvez  **créer votre équipe de rêve** à partir de joueurs actuels et légendaires, tout en la personnalisant.
--   **Construisez** votre équipe avec des joueurs obtenus via des **packs** ou sur le **marché des transferts**.
+-   **_Construisez_** votre équipe avec des joueurs obtenus via des **packs** ou sur le **marché des transferts**.
 -   Participez à des compétitions hebdomadaires, comme les **UT Champions** ou les **Division Rivals**, pour gagner des **récompenses**.
 -   N'oubliez pas les **Objectifs** et **Défis de Création d'Équipe (DCE)** pour obtenir des cartes spéciales.
 
